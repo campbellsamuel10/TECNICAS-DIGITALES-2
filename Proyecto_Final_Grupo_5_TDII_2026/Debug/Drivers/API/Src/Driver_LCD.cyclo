@@ -1,0 +1,7 @@
+../Drivers/API/Src/Driver_LCD.c:58:13:LCD_EnviarByte	3
+../Drivers/API/Src/Driver_LCD.c:86:13:LCD_EnviarComando	1
+../Drivers/API/Src/Driver_LCD.c:97:13:LCD_EnviarCaracter	1
+../Drivers/API/Src/Driver_LCD.c:121:6:LCD_Inicializar	4
+../Drivers/API/Src/Driver_LCD.c:167:6:LCD_EnviarCadena	4
+../Drivers/API/Src/Driver_LCD.c:189:6:LCD_Apuntar	4
+../Drivers/API/Src/Driver_LCD.c:215:6:LCD_Limpiar	3

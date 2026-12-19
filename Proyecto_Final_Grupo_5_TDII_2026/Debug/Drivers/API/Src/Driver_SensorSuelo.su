@@ -1,0 +1,3 @@
+../Drivers/API/Src/Driver_SensorSuelo.c:27:6:SensorHumedad_Inicializar	24	static
+../Drivers/API/Src/Driver_SensorSuelo.c:46:10:SensorHumedad_LeerValorMedido	16	static
+../Drivers/API/Src/Driver_SensorSuelo.c:77:9:SensorHumedad_LeerPorcentaje	32	static

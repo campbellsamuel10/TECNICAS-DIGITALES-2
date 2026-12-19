@@ -1,0 +1,7 @@
+../Drivers/API/Src/Driver_GPIO.c:29:6:Actuador_Inicializar	4
+../Drivers/API/Src/Driver_GPIO.c:63:6:Actuador_On	4
+../Drivers/API/Src/Driver_GPIO.c:79:6:Actuador_Off	3
+../Drivers/API/Src/Driver_GPIO.c:96:6:Actuador_Toggle	4
+../Drivers/API/Src/Driver_GPIO.c:116:6:Actuador_Set	2
+../Drivers/API/Src/Driver_GPIO.c:135:6:Actuador_UpdateLed	4
+../Drivers/API/Src/Driver_GPIO.c:164:6:Actuador_UpdateTimer	4

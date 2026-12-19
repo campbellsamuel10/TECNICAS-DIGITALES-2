@@ -1,0 +1,4 @@
+../Drivers/API/Src/Driver_Delay.c:26:6:Delay_Inicializar	24	static
+../Drivers/API/Src/Driver_Delay.c:53:8:Delay_Leer	16	static
+../Drivers/API/Src/Driver_Delay.c:88:6:Delay_Escribir	16	static
+../Drivers/API/Src/Driver_Delay.c:106:6:Delay_Reset	16	static

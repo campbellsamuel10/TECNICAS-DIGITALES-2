@@ -1,0 +1,2 @@
+../Drivers/API/Src/Driver_SHT30.c:38:6:SHT30_Inicializar	2
+../Drivers/API/Src/Driver_SHT30.c:80:6:SHT30_Leer	10

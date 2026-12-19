@@ -1,0 +1,7 @@
+../Drivers/API/Src/Driver_GPIO.c:29:6:Actuador_Inicializar	32	static
+../Drivers/API/Src/Driver_GPIO.c:63:6:Actuador_On	24	static
+../Drivers/API/Src/Driver_GPIO.c:79:6:Actuador_Off	24	static
+../Drivers/API/Src/Driver_GPIO.c:96:6:Actuador_Toggle	24	static
+../Drivers/API/Src/Driver_GPIO.c:116:6:Actuador_Set	16	static
+../Drivers/API/Src/Driver_GPIO.c:135:6:Actuador_UpdateLed	16	static
+../Drivers/API/Src/Driver_GPIO.c:164:6:Actuador_UpdateTimer	24	static

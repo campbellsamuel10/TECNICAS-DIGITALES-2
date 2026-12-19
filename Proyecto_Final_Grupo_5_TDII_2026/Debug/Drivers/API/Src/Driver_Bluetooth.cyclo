@@ -1,0 +1,3 @@
+../Drivers/API/Src/Driver_Bluetooth.c:32:6:Bluetooth_Inicializar	3
+../Drivers/API/Src/Driver_Bluetooth.c:55:6:Bluetooth_Enviar	4
+../Drivers/API/Src/Driver_Bluetooth.c:73:9:Bluetooth_Leer	4

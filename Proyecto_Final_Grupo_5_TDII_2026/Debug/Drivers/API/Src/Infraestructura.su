@@ -1,0 +1,8 @@
+../Drivers/API/Src/Infraestructura.c:53:6:Infra_I2C_Write	24	static
+../Drivers/API/Src/Infraestructura.c:69:6:Infra_I2C_Read	24	static
+../Drivers/API/Src/Infraestructura.c:89:6:Infra_UART_Write	16	static
+../Drivers/API/Src/Infraestructura.c:107:6:Infra_UART_Read	16	static
+../Drivers/API/Src/Infraestructura.c:132:10:Infra_ADC_Read	16	static
+../Drivers/API/Src/Infraestructura.c:161:6:Infra_GPIO_Write	24	static
+../Drivers/API/Src/Infraestructura.c:184:6:Infra_Delay	16	static
+../Drivers/API/Src/Infraestructura.c:195:10:Infra_GetTick	8	static

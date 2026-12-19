@@ -1,0 +1,7 @@
+../Drivers/API/Src/SysConfig.c:52:6:SysConfig_Inicializar	1
+../Drivers/API/Src/SysConfig.c:80:13:SystemClock_Config	3
+../Drivers/API/Src/SysConfig.c:128:13:MX_ADC1_Init	4
+../Drivers/API/Src/SysConfig.c:179:13:MX_I2C1_Init	2
+../Drivers/API/Src/SysConfig.c:204:13:MX_UART5_Init	2
+../Drivers/API/Src/SysConfig.c:227:13:MX_USART3_UART_Init	2
+../Drivers/API/Src/SysConfig.c:260:13:MX_GPIO_Init	1
